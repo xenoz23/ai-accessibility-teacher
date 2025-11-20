@@ -194,5 +194,3 @@ MIT License – free to use and modify.
 ## 🙌 Acknowledgements
 
 This project was built during the **Google AI Agents Intensive (Nov 2025)** and inspired by the goal of making education more accessible for every learner.
-
-```
