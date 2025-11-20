@@ -1,11 +1,11 @@
 
 ```markdown
-# 🧠 AI Accessibility Teacher
-### Making classroom materials accessible for low-vision students using a multi-agent system.
+🧠 AI Accessibility Teacher
+Making classroom materials accessible for low-vision students using a multi-agent system.
 
 ---
 
-## 📌 Overview
+📌 Overview
 
 Students with low vision often struggle to access classroom materials because most textbooks, worksheets and diagrams are not designed to be accessible. Teachers usually spend a lot of time rewriting every page in simpler language, adding alt text, and recording audio manually.  
 This process is slow, tiring, and often causes students to fall behind.
@@ -21,7 +21,7 @@ This project was built as a capstone for the **Google AI Agents Intensive**, dem
 
 ---
 
-## 🧩 Why Agents?
+🧩 Why Agents?
 
 Turning a classroom page into accessible content requires different kinds of intelligence:
 
@@ -36,23 +36,23 @@ A **multi-agent system** keeps everything clean, modular, and easy to extend.
 
 The agents used:
 
-### 🔍 Vision Agent  
+🔍 Vision Agent  
 Extracts text and counts images from PDFs using PyMuPDF.
 
-### ✏️ Simplification Agent  
+✏️ Simplification Agent  
 Cleans and rewrites content into clearer, simpler language.
 
-### 🔊 Audio Agent  
+🔊 Audio Agent  
 Generates spoken narration using local TTS engines.
 
-### 🧠 Memory Agent  
+🧠 Memory Agent  
 Remembers voice speed, style, and user preferences for consistency.
 
 Each agent focuses on one job, and together they create an accessible learning experience for low-vision students.
 
 ---
 
-## 🏗️ Architecture
+🏗️ Architecture
 
 ```
 
@@ -62,7 +62,7 @@ Memory Agent
 
 ```
 
-### Flow:
+Flow:
 1. User uploads a PDF  
 2. Vision Agent extracts raw text and counts diagrams  
 3. Simplification Agent cleans and rewrites content  
@@ -76,7 +76,7 @@ Memory Agent
 
 ---
 
-## ✨ Features
+✨ Features
 
 - Supports any PDF or scanned worksheet  
 - Simplifies complex text into clean, readable form  
@@ -88,7 +88,7 @@ Memory Agent
 
 ---
 
-## 📂 Project Structure
+📂 Project Structure
 
 ```
 
@@ -117,21 +117,21 @@ ai-accessibility-teacher/
 
 ---
 
-## 🛠️ Installation
+🛠️ Installation
 
-### 1. Clone the repository
+1. Clone the repository
 ```bash
 git clone https://github.com/xenoz23/ai-accessibility-teacher.git
 cd ai-accessibility-teacher
 ````
 
-### 2. Install dependencies
+2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Add a sample PDF
+3. Add a sample PDF
 
 Place any `.pdf` file inside:
 
@@ -141,7 +141,7 @@ samples/
 
 ---
 
-## ▶️ Usage
+▶️ Usage
 
 Run the pipeline:
 
@@ -156,7 +156,7 @@ Outputs will appear in:
 
 ---
 
-## 🎧 Sample Audio Script (for testing)
+🎧 Sample Audio Script (for testing)
 
 A demo introduction is included in `test_audio_script.txt`:
 
@@ -168,13 +168,13 @@ This can be used to test TTS quality and demonstrate project value.
 
 ---
 
-## 🎥 Demo Video (Optional for Kaggle)
+🎥 Demo Video (Optional for Kaggle)
 
 Add your YouTube link here once ready.
 
 ---
 
-## 🚀 Future Improvements
+🚀 Future Improvements
 
 * Real-time classroom capture
 * Support for full-textbook processing
@@ -185,12 +185,12 @@ Add your YouTube link here once ready.
 
 ---
 
-## 📜 License
+📜 License
 
 MIT License – free to use and modify.
 
 ---
 
-## 🙌 Acknowledgements
+🙌 Acknowledgements
 
 This project was built during the **Google AI Agents Intensive (Nov 2025)** and inspired by the goal of making education more accessible for every learner.
