@@ -196,13 +196,3 @@ MIT License – free to use and modify.
 This project was built during the **Google AI Agents Intensive (Nov 2025)** and inspired by the goal of making education more accessible for every learner.
 
 ```
-
----
-
-# 🎉 Want a **thumbnail image**, **banner**, or **architecture diagram** for your README?
-I can generate an image for your GitHub + Kaggle card.
-
-Just say:  
-👉 **"Make my project thumbnail"** or  
-👉 **"Make my architecture diagram"**
-```
